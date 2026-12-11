@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Meghdad%20Jafari&fontSize=52&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Backend-first%20fullstack%20developer&descSize=18&descAlignY=58" width="100%" />
+<img src="./profile/banner.svg" alt="Meghdad Jafari, backend-first fullstack developer in Gothenburg, Sweden" width="100%" />
 
 <p align="center">
   <a href="https://github.com/Megjafari">
