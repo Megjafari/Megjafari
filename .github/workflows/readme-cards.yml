@@ -41,6 +41,6 @@ jobs:
         with:
           feed_list: "https://blog.meghdadjafari.dev/rss.xml"
           max_post_count: 4
-          template: "- [$title]($url), $date"
+          template: "- [$title]($url), $date $newline"
           date_format: "d mmm yyyy"
           commit_message: "chore: refresh latest blog posts"
