@@ -41,16 +41,9 @@ I'm a fullstack developer in Gothenburg with a backend focus in C# and .NET. I b
 
 ### GitHub stats
 
-<p align="center">
-  <img height="170" alt="GitHub stats" src="./profile/stats.svg" />
-  <img height="170" alt="Most used languages" src="./profile/top-langs.svg" />
-</p>
+<img src="./profile/stats.svg" alt="GitHub stats: commits, pull requests, streaks, the contribution calendar and top languages" width="100%" />
 
-<p align="center">
-  <img alt="Contribution streak" src="./profile/streak.svg" />
-</p>
-
-<sub>Generated daily by a GitHub Action and committed to this repository, so nothing is fetched from a third party when you load this page.</sub>
+<sub>Built daily by a script in this repository from the GitHub API, so nothing is fetched from a third party when you load this page.</sub>
 
 ---
 
